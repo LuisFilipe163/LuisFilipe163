@@ -18,7 +18,7 @@
 Por dois anos fui o único desenvolvedor da VidrosRio, mantendo em produção o ERP da empresa em C#, com mentoria de um desenvolvedor sênior. Hoje sigo atendendo esse ERP como freelancer e desenvolvo o Fatura Social, um app de cobranças entre amigos com Pix.
 
 - 🔎 Procurando minha primeira vaga como **desenvolvedor .NET júnior**, CLT, remota ou no Rio de Janeiro
-- 🇬🇧 Inglês avançado (C1, EF SET)
+- 🌎 Inglês avançado (C1, EF SET)
 
 <br>
 
